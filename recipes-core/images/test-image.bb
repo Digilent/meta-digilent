@@ -6,6 +6,7 @@ IMAGE_INSTALL = "\
     packagegroup-core-boot \
     packagegroup-core-full-cmdline \
     ${CORE_IMAGE_EXTRA_INSTALL} \
+    i2c-tools \
     libgpiod \
     libgpiod-tools \
     htop \
