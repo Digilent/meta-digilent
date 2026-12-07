@@ -12,6 +12,7 @@ IMAGE_INSTALL = "\
     htop \
     test-suite \
     btop \
+    bash \
     "
 
 
