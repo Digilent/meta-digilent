@@ -15,10 +15,13 @@ IMAGE_INSTALL = "\
     "
 
 
+IMAGE_INSTALL:append = " kernel-module-ehset"
+
 #Example of customization
 IMAGE_INSTALL:append:genesys = " vim"
 IMAGE_INSTALL:append:genesys-3eg = " vim"
 IMAGE_INSTALL:append:genesys-5ev = " vim"
+
 
 IMAGE_FSTYPES:append = " wic"
 
